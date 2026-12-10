@@ -30,22 +30,28 @@ select {
   box-sizing: border-box;
 }
 
+html,
 body {
-  background-color: #ffc9e8;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  min-height: 100vh;
+  min-height: 100%;
+  margin: 0;
 }
 
+body {
+  background-color: rgb(232, 176, 238);
+  background-image: url("../public/assets/background/nighTime.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+/* background-image: url("nightTime.png"); */
+
 #game-container {
-  width: 800px;
-  height: 600px;
+  /* width: 200px;
+  height: 400px;
 
   overflow: hidden;
 
   border: 4px solid #ffffff;
-  border-radius: 12px;
+  border-radius: 12px; */
 }
